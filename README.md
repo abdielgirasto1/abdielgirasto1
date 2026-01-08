@@ -9,3 +9,11 @@ Saya bertanggung jawab pada penyelesaian studi tepat waktu, dan baru menyelesaik
 
 Saya juga memiliki gelar Sarjana Ilmu Komunikasi sejak 2023.<br>
 Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/abdielgirasto/) ku ya.
+
+### Github Statistic
+<p align="left">
+<a href="https://github.com/abdielgirasto1">
+  <img height="172em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=abdielgirasto1&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="172em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=abdielgirasto1&layout=compact&theme=algolia"/>
+  </a>
+  </p>
